@@ -13,23 +13,31 @@ const ProductDetails = () => {
   }
 
   return (
-    <div className="container d-flex justify-content-center align-items-center vh-100">
-      <div className="card p-4 text-center shadow-lg" style={{ width: "600px" , }}>
-        <h2 className="mb-3 mb-5">{product.name}</h2>
-
-        <img
+    <div className="container d-flex justify-content-center align-items-center min-vh-100">
+      <div
+        className="card p-3 p-md-4 text-center shadow-lg"
+        style={{ width: "90%", maxWidth: "600px" }}
+      >
+        <h2 className="mb-3 mb-md-5 fs-4 fs-md-2">{product.name}</h2>
+          <img
           src={product.image}
           alt={product.name}
           className="img-fluid mb-3 img-scale"
-          style={{ height: "290px", objectFit: "contain" }}
+          style={{
+            height: window.innerWidth < 768 ? "200px" : "290px",
+            objectFit: "contain"
+          }}
         />
 
-        <p className="fw-bold mt-5 fs-3">Price : {product.price}$</p>
-         <Link to={"/shop"} >
-        <button className="w-50 btn btn-primary" type="button">
-        <i class="fa-solid fa-arrow-left"></i>          Back To Product
-        </button>
-       </Link>
+        <p className="fw-bold mt-4 mt-md-5 fs-5 fs-md-3">
+          Price : {product.price}$
+        </p>
+
+        <Link to={"/shop"}>
+          <button className="w-75 w-md-50 btn btn-primary mt-3" type="button">
+            <i className="fa-solid fa-arrow-left"></i> Back To Product
+          </button>
+        </Link>
       </div>
     </div>
   );

@@ -26,40 +26,38 @@ const Home = () => {
       >
         
         {[ 
-        { title: "75% Off For Your First Shopping", img: home3 },
-    { title: "35% Off For Your First Shopping", img: image10 },
-    { title: "55% Off For Your First Shopping", img: image6 },
+          { title: "75% Off For Your First Shopping", img: home3 },
+          { title: "35% Off For Your First Shopping", img: image10 },
+          { title: "55% Off For Your First Shopping", img: image6 },
         ].map((slide, index) => (
           <SwiperSlide key={index}>
-            <div className="bg-primary bg-opacity-10 py-5">
+            <div className="bg-primary bg-opacity-10 py-3 py-md-5">
               <div className="container">
                 <div className="row align-items-center text-center text-md-start">
 
-               
-                  <div className="col-12 col-md-6 mb-4 mb-md-0">
-                    <h1 className="fw-bold mb-3 display-6 display-md-5">
+                  <div className="col-12 col-md-6 mb-3 mb-md-0">
+                    <h1 className="fw-bold mb-2 fs-3 fs-md-1">
                       {slide.title}
                     </h1>
 
-                    <p className="text-muted mb-4">
-                     Discover the best products with high quality and prices for everyone.
+                    <p className="text-muted mb-3 small">
+                      Discover the best products with high quality and prices for everyone.
                     </p>
 
                     <Link to="/shop">
-                      <button className="btn btn-dark rounded-pill px-4 py-2">
+                      <button className="btn btn-dark rounded-pill px-3 px-md-4 py-2 btn-sm btn-md">
                         Shop Now
                       </button>
                     </Link>
                   </div>
 
-              
                   <div className="col-12 col-md-6 text-center">
                     <img
                       src={slide.img}
                       alt="shopping"
                       className="img-fluid"
                       style={{
-                        maxHeight: "350px",
+                        maxHeight: window.innerWidth < 768 ? "200px" : "350px",
                         objectFit: "contain",
                       }}
                     />
