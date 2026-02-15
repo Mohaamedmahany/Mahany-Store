@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Mahany-Store/static/css/main.5d52ed3d.css",
-    "main.js": "/Mahany-Store/static/js/main.81d62dd9.js",
+    "main.js": "/Mahany-Store/static/js/main.752d3d76.js",
     "static/media/image15.jpg": "/Mahany-Store/static/media/image15.066a994d36d7ee59a0e0.jpg",
     "static/media/image2.jpg": "/Mahany-Store/static/media/image2.726a783a7751afc13d8e.jpg",
     "static/media/image12.jpg": "/Mahany-Store/static/media/image12.2ba19de791045813aac6.jpg",
@@ -24,10 +24,10 @@
     "static/media/home3.png": "/Mahany-Store/static/media/home3.ab34f22bd9bf81f6c7b7.png",
     "index.html": "/Mahany-Store/index.html",
     "main.5d52ed3d.css.map": "/Mahany-Store/static/css/main.5d52ed3d.css.map",
-    "main.81d62dd9.js.map": "/Mahany-Store/static/js/main.81d62dd9.js.map"
+    "main.752d3d76.js.map": "/Mahany-Store/static/js/main.752d3d76.js.map"
   },
   "entrypoints": [
     "static/css/main.5d52ed3d.css",
-    "static/js/main.81d62dd9.js"
+    "static/js/main.752d3d76.js"
   ]
 }
